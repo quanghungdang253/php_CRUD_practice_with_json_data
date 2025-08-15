@@ -1,0 +1,43 @@
+
+html {
+    font-size: 62.5%;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.main {
+
+}
+button {
+    display: inline-block;
+    padding: 1rem;
+    font-weight: bold;
+    color: black;
+}
+input {
+    display: inline-block;
+    min-width: 30em;
+    padding: 1rem;
+}
+
+.main__input {
+    display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 1rem;
+    background-color: beige;
+    padding: 1rem 1rem 1rem 1rem;
+    min-height: 20rem;
+    border-radius: 1rem;
+}
+.main__input-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
